@@ -1,9 +1,0 @@
-# Services
-
-What will my clients bring in this year?
-
-Regular clients and visits, with the season, rain-outs, drive time and unpaid invoices.
-
-- Not open yet. A person can ask for it at https://services.yearyield.dev/ and get an email when it opens.
-- Every industry: https://yearyield.dev/llms.txt
-- Made by Magnitude Inc., as part of OpenOrigin (https://openorigin.sh).
